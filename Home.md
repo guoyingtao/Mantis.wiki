@@ -1,1 +1,2 @@
-Welcome to the Mantis wiki!
+# Information
+* [Change Log](https://github.com/guoyingtao/Mantis/blob/master/CHANGELOG.md)
